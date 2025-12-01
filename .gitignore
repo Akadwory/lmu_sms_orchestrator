@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs & temp
+logs/
+*.log
+*.tmp
+
+# Local config / secrets
+config.yaml
+config/*.local.yaml
+
+# Data exports
+data/*.csv
+data/*.xlsx
+data/*.json
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
